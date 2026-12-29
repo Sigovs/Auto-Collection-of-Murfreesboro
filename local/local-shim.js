@@ -19,3 +19,6 @@
     };
   });
 })(jQuery);
+
+// Preview only: mark the holiday video popup as already seen so it does not cover the page.
+try { sessionStorage.setItem('apnHolidayVideo2026', '1'); } catch (e) {}
