@@ -1,7 +1,7 @@
 // Local copy only: the AAN backend (/isapi_xml.php) is not here.
 // Inventory requests get the snapshot; every other backend call is dropped.
 (function ($) {
-  var LIVE = 'https://www.autocollectionofmurfreesboro.com';
+  var LIVE = 'https://www.autopronashville.com';
   ['get', 'post'].forEach(function (method) {
     var original = $[method];
     $[method] = function (url) {

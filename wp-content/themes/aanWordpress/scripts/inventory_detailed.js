@@ -10,7 +10,6 @@ listing_tags = [
 	{ name: 'og:url', value: ''},
 ],
 listing_title_tag = '',
-// edmunds_tag = '',
 adjustTilesImages = (container_id) => {
 	let im_height = 0;
 	$('#'+ container_id).find('img').each((k, img) => {
@@ -23,18 +22,6 @@ adjustTilesImages = (container_id) => {
 		}
 	});
 },
-/* edmundsReload = (vdp) => {
-	if (vdp) {
-		edmunds_tag = $('#edmunds_listing .edmunds-trade-in');
-		$('#edmunds_listing .edmunds-trade-in').remove();
-
-		// $('body').html($('body').html())
-		// jQuery( document ).trigger( "ready" ).unbind( "ready" );
-	} else {
-		$('#edmunds_listing').prepend(edmunds_tag);
-	}
-	window.EDM && window.EDM.loadWidgets && window.EDM.loadWidgets();
-},*/
 getDetailed = (e, id) => {
 	if (e)
 		e.preventDefault();
@@ -78,11 +65,9 @@ getDetailed = (e, id) => {
 						$('meta[name="description"]').attr('content', tag_value);
 					}
 				})
-
                 $('link[rel="canonical"]').attr('href', url);
             }
  			document.title = tags['og:title'];
-			// edmundsReload(true);
 			datailedInit();
 		});
 	});
@@ -94,7 +79,7 @@ datailedInit = () => {
 		// $('#detailed_page').animate({
 		// 	scrollTop: $('#tabs').offset().top - $('#detailed_page').offset().top
 		// }, 1000);
-// console.log($('#tabs').offset().top, $('#detailed_page').offset().top);
+console.log($('#tabs').offset().top, $('#detailed_page').offset().top);
 		// alert(target);
 	});
 	if (typeof carfaxInit == 'function')
@@ -338,7 +323,7 @@ backToListing = () => {
  	$('#detailed_page_wrapper').css('display', 'none');
 	$('#detailed_page').hide().html('');
 	is_listing_page = true;
-	
+
 	window.history.pushState( {}, null, current_listing);
 
 	listing_tags.map((val, k) => {
@@ -350,8 +335,6 @@ backToListing = () => {
 			$('meta[name="description"]').attr('content', val.value);
 		}
 	})
-
-	edmundsReload(false);
     $('link[rel="canonical"]').attr('href', current_listing);
     document.title = listing_title_tag;
 },
@@ -411,12 +394,13 @@ $(document).ready(function(e) {
 		}, 500);
 	});
 });
-window.onpopstate = function (event) {
+window.addEventListener('popstate', function (event) {
 	var loc = document.location.href.match(/-c-(\d*)\//);
+
 	if (loc != null) {
 		getDetailed(false, document.location.href);
 	} else if (is_listing_page) { 
 		readHash();
 		getSearchResults();
 	} else backToListing();
-};
+});

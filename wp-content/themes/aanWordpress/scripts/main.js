@@ -112,8 +112,6 @@ $bannerSlider;
  * hide title tooltips on mouse over
 */
 $( document ).ready(function(){
-
- console.log('document ready');
     var cachedTitle = '';
     $( 'a[title]' ).on( 'mouseenter', function(){
         var $this = $( this );

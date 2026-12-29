@@ -11324,7 +11324,7 @@ header.addbg {
 }
 .slider .home-slider .item {
   height: 100%;
-  min-height: 70vh;
+  min-height: 107vh;
   display: flex;
   background-color: #2C2C2C;
   align-items: flex-end;
@@ -11351,7 +11351,7 @@ header.addbg {
 }
 @media (max-width: 820.99px) {
   .slider .home-slider .item {
-    min-height: 70vh;
+    min-height: 100vh;
     background-size: cover;
     background-position: center;
     margin-top: 72px;
@@ -11624,9 +11624,9 @@ header.addbg {
   background: #AA0000;
 }
 .banner-section .section-btn {
-  position: relative;
+  position: absolute;
   z-index: 1;
-  bottom: 10px;
+  bottom: 0;
 }
 
 .section-btn {
@@ -13582,7 +13582,7 @@ header .head-collection a {
 }
 
 .sell-vehicle-section {
-  background: url("../images/sell-your-car.png") no-repeat top center/cover;
+  background: url("../images/sell-your-car.jpg") no-repeat top center/cover;
   padding: 50px 0;
 }
 .sell-vehicle-section .section-title {
@@ -14117,7 +14117,7 @@ header .head-collection a {
 }
 
 .about-section {
-  background: url("../images/about-bg.png") no-repeat top center/cover;
+  background: url("../images/about-bg.jpg") no-repeat top center/cover;
   padding: 50px 0;
 }
 @media (max-width: 820.99px) {
@@ -14178,7 +14178,7 @@ header .head-collection a {
 }
 
 .service-section {
-  background: url("../images/services-bg.png") no-repeat 0 0/cover;
+  background: url("../images/services-bg.jpg") no-repeat 0 0/cover;
   padding: 50px 0;
 }
 @media (max-width: 820.99px) {
@@ -14309,7 +14309,7 @@ header .head-collection a {
 .finance-service {
   padding: 0px 0;
   font-family: "Oswald";
-  background: url("../images/finance-service-bg.png") no-repeat 0 0/cover;
+  background: url("../images/finance-service-bg.jpg") no-repeat 0 0/cover;
 }
 @media (max-width: 820.99px) {
   .finance-service {

@@ -22,7 +22,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/21103/main/f/Used-2021-Ferrari-F8-Spider-w-SUSPENSION-LIFTER-CARBON-FIBER-DRIVER-ZONE--LEDS-MATTE-PPF-LOADED--1795317164.jpg",
   "url_link": "/used-vehicle-2021-ferrari-f8-spider-w-suspension-lifter-carbon-fiber-driver-zone-leds-matte-ppf-loaded-c-21103/",
   "vehicle_name": "Used 2021 Ferrari F8 Spider w/ SUSPENSION LIFTER, CARBON FIBER DRIVER ZONE +LEDS, MATTE PPF, LOADED!!",
-  "image_link_alt": "Used 2021 Ferrari F8 Spider w/ SUSPENSION LIFTER, CARBON FIBER DRIVER ZONE +LEDS, MATTE PPF, LOADED!! for sale $474,900 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2021 Ferrari F8 Spider w/ SUSPENSION LIFTER, CARBON FIBER DRIVER ZONE +LEDS, MATTE PPF, LOADED!! for sale $474,900 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "20713",
@@ -46,7 +46,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/20713/main/f/Used-2023-Lamborghini-Urus-Performante-w-ADVANCED-3D-B-O-AUDIO-23-INCH-WHEELS-PANORAMIC-ROOF-1784860916.jpg",
   "url_link": "/used-vehicle-2023-lamborghini-urus-performante-w-advanced-3d-b-o-audio-23-inch-wheels-panoramic-roof-c-20713/",
   "vehicle_name": "Used 2023 Lamborghini Urus Performante w/ ADVANCED 3D B&O AUDIO, 23 INCH WHEELS, PANORAMIC ROOF",
-  "image_link_alt": "Used 2023 Lamborghini Urus Performante w/ ADVANCED 3D B&O AUDIO, 23 INCH WHEELS, PANORAMIC ROOF for sale $269,950 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2023 Lamborghini Urus Performante w/ ADVANCED 3D B&O AUDIO, 23 INCH WHEELS, PANORAMIC ROOF for sale $269,950 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "21138",
@@ -70,7 +70,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/21138/main/f/Used-2024-Mercedes-Benz-G-63-AMG-w-WIDESTAR-BRABUS-STYLE-FULL-KIT-MANUFAKTUR-INTERIOR-PKG-PLUS-1796777690.jpg",
   "url_link": "/used-vehicle-2024-mercedes-benz-g-63-amg-w-widestar-brabus-style-full-kit-manufaktur-interior-pkg-plus-c-21138/",
   "vehicle_name": "Used 2024 Mercedes-Benz G 63 AMG w/ WIDESTAR BRABUS STYLE FULL KIT, MANUFAKTUR INTERIOR PKG PLUS",
-  "image_link_alt": "Used 2024 Mercedes-Benz G 63 AMG w/ WIDESTAR BRABUS STYLE FULL KIT, MANUFAKTUR INTERIOR PKG PLUS for sale $264,850 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2024 Mercedes-Benz G 63 AMG w/ WIDESTAR BRABUS STYLE FULL KIT, MANUFAKTUR INTERIOR PKG PLUS for sale $264,850 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "21196",
@@ -94,7 +94,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/21196/main/f/Used-2020-Lamborghini-Urus-Widebody-1797394185.jpg",
   "url_link": "/used-vehicle-2020-lamborghini-urus-widebody-c-21196/",
   "vehicle_name": "Used 2020 Lamborghini Urus Widebody",
-  "image_link_alt": "Used 2020 Lamborghini Urus Widebody for sale $259,900 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2020 Lamborghini Urus Widebody for sale $259,900 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "20618",
@@ -118,7 +118,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/20618/main/f/Used-2026-Chevrolet-Corvette-ZR1-3LZ-w-ZR1-CARBON-FIBER-AERO-PKG-FRONT-LIFT-1793809606.jpg",
   "url_link": "/used-vehicle-2026-chevrolet-corvette-zr1-3lz-w-zr1-carbon-fiber-aero-pkg-front-lift-c-20618/",
   "vehicle_name": "Used 2026 Chevrolet Corvette ZR1 3LZ w/ ZR1 CARBON FIBER AERO PKG, FRONT LIFT",
-  "image_link_alt": "Used 2026 Chevrolet Corvette ZR1 3LZ w/ ZR1 CARBON FIBER AERO PKG, FRONT LIFT for sale $232,900 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2026 Chevrolet Corvette ZR1 3LZ w/ ZR1 CARBON FIBER AERO PKG, FRONT LIFT for sale $232,900 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "21232",
@@ -142,7 +142,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/21232/main/f/Used-2025-Mercedes-Benz-G-63-AMG-w-MANUFAKTUR-INTERIOR-PKG-PLUS-AMG-PERFORMANCE-PKG-NIGHT-PKG-MAGNO-1798514148.jpg",
   "url_link": "/used-vehicle-2025-mercedes-benz-g-63-amg-w-manufaktur-interior-pkg-plus-amg-performance-pkg-night-pkg-magno-c-21232/",
   "vehicle_name": "Used 2025 Mercedes-Benz G 63 AMG w/ MANUFAKTUR INTERIOR PKG PLUS, AMG PERFORMANCE PKG, NIGHT PKG MAGNO",
-  "image_link_alt": "Used 2025 Mercedes-Benz G 63 AMG w/ MANUFAKTUR INTERIOR PKG PLUS, AMG PERFORMANCE PKG, NIGHT PKG MAGNO for sale $219,950 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2025 Mercedes-Benz G 63 AMG w/ MANUFAKTUR INTERIOR PKG PLUS, AMG PERFORMANCE PKG, NIGHT PKG MAGNO for sale $219,950 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "20952",
@@ -166,7 +166,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/20952/main/f/Used-2023-Lamborghini-Urus-S-w-ADVANCED-3D-STYLE-PKG-PANORAMIC-ROOF-STARLIGHT-HEADLINER-1791319875.jpg",
   "url_link": "/used-vehicle-2023-lamborghini-urus-s-w-advanced-3d-style-pkg-panoramic-roof-starlight-headliner-c-20952/",
   "vehicle_name": "Used 2023 Lamborghini Urus S w/ ADVANCED 3D, STYLE PKG, PANORAMIC ROOF, STARLIGHT HEADLINER",
-  "image_link_alt": "Used 2023 Lamborghini Urus S w/ ADVANCED 3D, STYLE PKG, PANORAMIC ROOF, STARLIGHT HEADLINER for sale $213,900 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2023 Lamborghini Urus S w/ ADVANCED 3D, STYLE PKG, PANORAMIC ROOF, STARLIGHT HEADLINER for sale $213,900 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "21151",
@@ -190,7 +190,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/21151/main/f/Used-2020-Audi-R8-52-quattro-V10-performance-w-EXTERIOR-CARBON-FIBER-PKG-B-O-AUDIO-1796955823.jpg",
   "url_link": "/used-vehicle-2020-audi-r8-5.2-quattro-v10-performance-w-exterior-carbon-fiber-pkg-b-o-audio-c-21151/",
   "vehicle_name": "Used 2020 Audi R8 5.2 quattro V10 performance w/ EXTERIOR CARBON FIBER PKG, B&O AUDIO",
-  "image_link_alt": "Used 2020 Audi R8 5.2 quattro V10 performance w/ EXTERIOR CARBON FIBER PKG, B&O AUDIO for sale $194,950 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2020 Audi R8 5.2 quattro V10 performance w/ EXTERIOR CARBON FIBER PKG, B&O AUDIO for sale $194,950 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "20870",
@@ -214,7 +214,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/20870/main/f/Used-2024-Mercedes-Benz-G-63-w-G800-Widestar-Brabus-Style-Kit--100K-in-Aftermarkets-1789175250.jpg",
   "url_link": "/used-vehicle-2024-mercedes-benz-g-63-w-g800-widestar-brabus-style-kit-100k-in-aftermarkets-c-20870/",
   "vehicle_name": "Used 2024 Mercedes-Benz G 63 w/ G800 Widestar Brabus Style Kit! $100K in Aftermarkets",
-  "image_link_alt": "Used 2024 Mercedes-Benz G 63 w/ G800 Widestar Brabus Style Kit! $100K in Aftermarkets for sale $193,900 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2024 Mercedes-Benz G 63 w/ G800 Widestar Brabus Style Kit! $100K in Aftermarkets for sale $193,900 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "21203",
@@ -238,7 +238,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/21203/main/f/Used-2018-Rolls-Royce-Wraith-Black-Badge-w-STARLIGHT-HEADLINER-BESPOKE-AUDIO-431K-MSRP--1798305730.jpg",
   "url_link": "/used-vehicle-2018-rolls-royce-wraith-black-badge-w-starlight-headliner-bespoke-audio-431k-msrp-c-21203/",
   "vehicle_name": "Used 2018 Rolls-Royce Wraith Black Badge w/ STARLIGHT HEADLINER, BESPOKE AUDIO, 431K MSRP!!",
-  "image_link_alt": "Used 2018 Rolls-Royce Wraith Black Badge w/ STARLIGHT HEADLINER, BESPOKE AUDIO, 431K MSRP!! for sale $189,950 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2018 Rolls-Royce Wraith Black Badge w/ STARLIGHT HEADLINER, BESPOKE AUDIO, 431K MSRP!! for sale $189,950 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "20751",
@@ -262,7 +262,7 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/20751/main/f/Used-2023-Mercedes-Benz-G-63-AMG-EXCLUSIVE-INTERIOR-PKG-PLUS-PERFORMANCE-PKG-CARBON-FIBER-TRIM-1786162767.jpg",
   "url_link": "/used-vehicle-2023-mercedes-benz-g-63-amg-exclusive-interior-pkg-plus-performance-pkg-carbon-fiber-trim-c-20751/",
   "vehicle_name": "Used 2023 Mercedes-Benz G 63 AMG EXCLUSIVE INTERIOR PKG PLUS, PERFORMANCE PKG, CARBON FIBER TRIM",
-  "image_link_alt": "Used 2023 Mercedes-Benz G 63 AMG EXCLUSIVE INTERIOR PKG PLUS, PERFORMANCE PKG, CARBON FIBER TRIM for sale $170,900 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2023 Mercedes-Benz G 63 AMG EXCLUSIVE INTERIOR PKG PLUS, PERFORMANCE PKG, CARBON FIBER TRIM for sale $170,900 at Autopro Nashville in Brentwood TN"
  },
  {
   "id": "21149",
@@ -286,6 +286,6 @@ window.INVENTORY_SNAPSHOT = [
   "image_link": "imagetag/21149/main/f/Used-2007-Ferrari-F430-w-CARBON-CERAMIC-BRAKES-KICKER-AUDIO-SCUDERIA-REAR-CARBON-FIBER-GRILLES-1796776402.jpg",
   "url_link": "/used-vehicle-2007-ferrari-f430-w-carbon-ceramic-brakes-kicker-audio-scuderia-rear-carbon-fiber-grilles-c-21149/",
   "vehicle_name": "Used 2007 Ferrari F430 w/ CARBON CERAMIC BRAKES, KICKER AUDIO, SCUDERIA REAR CARBON FIBER GRILLES",
-  "image_link_alt": "Used 2007 Ferrari F430 w/ CARBON CERAMIC BRAKES, KICKER AUDIO, SCUDERIA REAR CARBON FIBER GRILLES for sale $169,950 at Auto Collection Murfreesboro in Brentwood TN"
+  "image_link_alt": "Used 2007 Ferrari F430 w/ CARBON CERAMIC BRAKES, KICKER AUDIO, SCUDERIA REAR CARBON FIBER GRILLES for sale $169,950 at Autopro Nashville in Brentwood TN"
  }
 ];
