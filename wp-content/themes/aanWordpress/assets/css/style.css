@@ -13582,7 +13582,7 @@ header .head-collection a {
 }
 
 .sell-vehicle-section {
-  background: url("../images/sell-your-car.jpg") no-repeat top center/cover;
+  background: url("../images/sell-your-car-mclaren.jpg") no-repeat top center/cover;
   padding: 50px 0;
 }
 .sell-vehicle-section .section-title {
@@ -14117,7 +14117,7 @@ header .head-collection a {
 }
 
 .about-section {
-  background: url("../images/about-bg.jpg") no-repeat top center/cover;
+  background: url("../images/about-bg-aventador.jpg") no-repeat top center/cover;
   padding: 50px 0;
 }
 @media (max-width: 820.99px) {
@@ -15384,3 +15384,41 @@ footer .footer-copyright .aan-name {
 }
 
 /*# sourceMappingURL=style.css.map */
+
+/* The cover photo always fills the hero, with no strip of background above it */
+.slider .home-slider .item .slide-image {
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+@media (max-width: 820.99px) {
+  .slider .home-slider .item .slide-image {
+    object-position: 44% 50%;
+  }
+}
+@media (min-width: 451px) and (max-width: 820.99px) {
+  .slider .home-slider .item {
+    margin-top: 113px;
+  }
+}
+/* Shade behind the menu and the headline, tied to the hero edges so it works with any photo */
+.slider .home-slider .item picture:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.78) 0, rgba(0, 0, 0, 0.71) 90px, rgba(0, 0, 0, 0) 250px), linear-gradient(to top, rgba(0, 0, 0, 0.88) 0, rgba(0, 0, 0, 0.72) 230px, rgba(0, 0, 0, 0) 400px);
+}
+@media (max-width: 1024.99px) {
+  .slider .home-slider .item picture:after {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 0, rgba(0, 0, 0, 0) 130px), linear-gradient(to top, rgba(0, 0, 0, 0.88) 0, rgba(0, 0, 0, 0.72) 205px, rgba(0, 0, 0, 0) 300px);
+  }
+}
+@media (max-width: 820.99px) {
+  .slider .home-slider .item picture:after {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0, rgba(0, 0, 0, 0.6) 130px, rgba(0, 0, 0, 0) 280px);
+  }
+}
