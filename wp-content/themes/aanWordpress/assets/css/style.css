@@ -15750,3 +15750,41 @@ header#header.addbg:has(.navbar-collapse.collapsing) {
     margin-bottom: calc(86vw - 130px);
   }
 }
+/* Homepage, tablet portrait and phone: no bar behind the menu until the page is scrolled.
+   The cover photo starts at the very top of the screen, under the header. */
+@media (max-width: 820.99px) {
+  .home header#header:not(.addbg) {
+    background: transparent;
+  }
+  .home header#header:has(.navbar-collapse.show),
+  .home header#header:has(.navbar-collapse.collapsing) {
+    background: #000;
+  }
+  .slider .home-slider .item {
+    margin-top: 0;
+    min-height: max(520px, 100vh);
+    min-height: max(520px, 100svh);
+    padding-top: calc(118px + 3vh);
+  }
+}
+@media (max-width: 450.99px) {
+  .slider .home-slider .item {
+    padding-top: calc(90px + 3vh);
+  }
+}
+/* Keeps the cars below the headline on short screens: the photo grows from the top edge */
+@media (max-width: 820.99px) {
+  .slider .home-slider .item {
+    overflow: hidden;
+  }
+  .slider .home-slider .item .slide-image {
+    top: 0;
+    bottom: auto;
+    height: max(100%, 1130px);
+  }
+}
+@media (max-width: 450.99px) {
+  .slider .home-slider .item .slide-image {
+    height: max(100%, calc(262px + 7.5vh + 127vw));
+  }
+}
