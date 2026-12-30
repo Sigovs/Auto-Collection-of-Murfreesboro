@@ -15671,10 +15671,29 @@ header#header.addbg:has(.navbar-collapse.collapsing) {
     top: 56px;
   }
 }
-@media (max-width: 600px) {
+/* Tablet portrait and phone: the headline is stacked in three lines above the cars,
+   like on the old mobile cover, with a darker top so it stays readable on the trees */
+@media (max-width: 820.99px) {
+  .slider .home-slider .item {
+    align-items: flex-start;
+    padding-top: calc(18px + 3vh);
+  }
   .slider .home-slider .item .banner-content h1 {
-    font-size: 6.7vw;
-    white-space: nowrap;
+    padding-bottom: 0;
+    font-size: min(13.5vw, 72px);
+    line-height: 1.16;
+    white-space: normal;
+  }
+  .slider .home-slider .item .banner-content h1 img {
+    display: block;
+    width: 4.75em;
+    max-width: none;
+    margin: 0.18em auto -0.04em;
+  }
+  .slider .home-slider .item picture:after {
+    background: linear-gradient(to bottom, rgba(10, 13, 20, 0.82) 0, rgba(10, 13, 20, 0.72) 22%, rgba(10, 13, 20, 0.5) 34%, rgba(10, 13, 20, 0) 50%),
+      linear-gradient(to top, rgba(10, 13, 20, 0.95) 0, rgba(10, 13, 20, 0.6) 130px, rgba(10, 13, 20, 0) 270px),
+      linear-gradient(to top, rgba(10, 13, 20, 0.7) 0, rgba(10, 13, 20, 0.35) 22%, rgba(10, 13, 20, 0) 45%);
   }
 }
 /* Tablet and phone: "Finance services" shows the road instead of the blurred left edge
