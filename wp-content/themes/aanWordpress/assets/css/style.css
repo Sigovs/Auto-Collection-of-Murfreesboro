@@ -15677,3 +15677,39 @@ header#header.addbg:has(.navbar-collapse.collapsing) {
     white-space: nowrap;
   }
 }
+/* Tablet and phone: "Finance services" shows the road instead of the blurred left edge
+   of the photo, darker behind the title, with space under the arrow */
+@media (max-width: 991.98px) {
+  .finance-service {
+    background: linear-gradient(to bottom, rgba(10, 13, 20, 0.6) 0, rgba(10, 13, 20, 0.45) 130px, rgba(10, 13, 20, 0) 340px), url("../images/finance-service-bg.jpg") no-repeat 85% 0/cover;
+    padding-bottom: 40px;
+  }
+}
+/* Tablet and phone: the "Service department" photo is shown whole at the top and fades into
+   the dark background, instead of being stretched over the full length of the section */
+@media (max-width: 991.98px) {
+  .service-section {
+    background: linear-gradient(to bottom, rgba(19, 22, 29, 0.5) 0, rgba(19, 22, 29, 0) 10vw, rgba(19, 22, 29, 0) 24vw, rgba(19, 22, 29, 0.75) 40vw, rgb(19, 22, 29) 55vw), url("../images/services-bg.jpg") no-repeat 50% 0/100% auto, rgb(19, 22, 29);
+    padding-top: 34vw;
+  }
+  .service-section .section-title {
+    margin-bottom: 40px;
+  }
+  .service-section .service-box h5 {
+    font-size: 23px;
+  }
+}
+@media (max-width: 767.98px) {
+  .service-section .section-title {
+    font-size: min(45px, 11vw);
+  }
+  .service-section .service-box h5 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 599.98px) {
+  .service-section {
+    background: linear-gradient(to bottom, rgba(19, 22, 29, 0.5) 0, rgba(19, 22, 29, 0) 60px, rgba(19, 22, 29, 0) 190px, rgba(19, 22, 29, 0.75) 290px, rgb(19, 22, 29) 395px), url("../images/services-bg.jpg") no-repeat 42% 0/auto 400px, rgb(19, 22, 29);
+    padding-top: 265px;
+  }
+}
