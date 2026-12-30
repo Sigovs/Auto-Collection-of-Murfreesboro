@@ -13582,7 +13582,7 @@ header .head-collection a {
 }
 
 .sell-vehicle-section {
-  background: linear-gradient(to bottom, rgb(10, 13, 20) 0, rgba(10, 13, 20, 0.6) 110px, rgba(10, 13, 20, 0) 300px), url("../images/sell-your-car-mclaren.jpg") no-repeat top center/cover;
+  background: linear-gradient(to bottom, rgb(10, 13, 20) 0, rgba(10, 13, 20, 0.97) 60px, rgba(10, 13, 20, 0.88) 140px, rgba(10, 13, 20, 0.7) 240px, rgba(10, 13, 20, 0.46) 360px, rgba(10, 13, 20, 0.23) 480px, rgba(10, 13, 20, 0.07) 600px, rgba(10, 13, 20, 0) 720px), url("../images/sell-your-car-mclaren.jpg") no-repeat top center/cover;
   padding: 50px 0;
 }
 .sell-vehicle-section .section-title {
@@ -15431,4 +15431,145 @@ footer .footer-copyright .aan-name {
     linear-gradient(to top, rgba(10, 13, 20, 0.95) 0, rgba(10, 13, 20, 0.6) 130px, rgba(10, 13, 20, 0) 270px),
     linear-gradient(to top, rgba(10, 13, 20, 0.7) 0, rgba(10, 13, 20, 0.35) 22%, rgba(10, 13, 20, 0) 45%);
   }
+}
+/* "Sell your vehicle" fills the screen on desktop. The top padding clears the fixed 105px header. */
+@media (min-width: 1025px) {
+  .sell-vehicle-section {
+    display: flex;
+    min-height: 100vh;
+    padding: 135px 0 50px;
+  }
+  .sell-vehicle-section > .container-new {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .sell-vehicle-section > .container-new > .row + .row {
+    margin-top: 30px !important;
+    padding-top: 0 !important;
+  }
+}
+@media (min-width: 1025px) and (max-height: 1000px) {
+  .sell-vehicle-section {
+    padding: 125px 0 30px;
+  }
+  .sell-vehicle-section .offer-select .form-control {
+    margin-bottom: 8px;
+  }
+}
+@media (min-width: 1025px) and (max-height: 850px) {
+  .sell-vehicle-section {
+    padding: 115px 0 20px;
+  }
+  .sell-vehicle-section > .container-new > .row + .row {
+    margin-top: 15px !important;
+  }
+  .sell-vehicle-section h3 {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+  }
+  .sell-vehicle-section .offer-select .form-control {
+    height: 44px;
+    margin-bottom: 6px;
+  }
+  .sell-vehicle-section .how-it-work {
+    padding: 16px 24px 4px;
+  }
+  .sell-vehicle-section .how-it-work h5 {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+}
+/* Air where content touched the edge of its section */
+.banner-section .section-btn {
+  bottom: 40px;
+}
+.home-inventory,
+.finance-service {
+  padding-top: 90px;
+}
+@media (max-width: 820.99px) {
+  .banner-section .section-btn {
+    bottom: 24px;
+  }
+  .home-inventory,
+  .finance-service {
+    padding-top: 50px;
+  }
+}
+/* "About our company" fills the screen on desktop, with the arrow at the bottom */
+@media (min-width: 1025px) {
+  .about-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 135px 0 40px;
+  }
+  .about-section .section-btn {
+    margin: 30px 0 0 !important;
+  }
+}
+@media (min-width: 1025px) and (max-height: 1000px) {
+  .about-section {
+    padding: 125px 0 30px;
+  }
+  .about-section .section-title {
+    margin-bottom: 35px;
+  }
+  .about-section .section-btn {
+    margin-top: 20px !important;
+  }
+}
+@media (min-width: 1025px) and (max-height: 850px) {
+  .about-section {
+    padding: 115px 0 20px;
+  }
+  .about-section .section-title {
+    margin-bottom: 20px;
+  }
+  .about-section p {
+    margin-bottom: 18px;
+  }
+}
+/* The cover headline moves up with the arrow so the two never touch */
+@media (min-width: 821px) {
+  .slider .home-slider .item .banner-content h1 {
+    padding-bottom: 165px;
+  }
+}
+/* The plaque never makes "About our company" taller than the screen */
+@media (min-width: 1025px) {
+  .about-section .col-5 .img-fluid {
+    display: block;
+    width: auto;
+    max-height: calc(100vh - 335px);
+    margin-left: auto;
+  }
+}
+/* Slightly see-through header after scrolling. The blur sits on a pseudo-element
+   so that it does not affect the menu inside the header. */
+header#header.addbg {
+  background: rgba(0, 0, 0, 0.72);
+}
+header#header.addbg:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+@media (max-width: 820.99px) {
+  header#header.addbg {
+    background: rgba(0, 0, 0, 0.82);
+  }
+}
+/* The open menu is solid black, so the header is too */
+header#header.addbg:has(.navbar-collapse.show),
+header#header.addbg:has(.navbar-collapse.collapsing) {
+  background: #000;
 }
