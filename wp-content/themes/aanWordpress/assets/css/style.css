@@ -14117,7 +14117,7 @@ header .head-collection a {
 }
 
 .about-section {
-  background: url("../images/about-bg-aventador.jpg") no-repeat top center/cover;
+  background: url("../images/about-bg-aventador.jpg?2") no-repeat top center/cover;
   padding: 50px 0;
 }
 @media (max-width: 820.99px) {
