@@ -15788,3 +15788,98 @@ header#header.addbg:has(.navbar-collapse.collapsing) {
     height: max(100%, calc(262px + 7.5vh + 127vw));
   }
 }
+/* Phone and tablet menu: large rows, submenus open in the list */
+@media (max-width: 1199.98px) {
+  header#header:has(.navbar-collapse.show),
+  header#header:has(.navbar-collapse.collapsing) {
+    background: #000;
+  }
+  header#header .navbar-collapse.show {
+    max-height: calc(100vh - 130px);
+    max-height: calc(100svh - 130px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  header#header .navbar-nav {
+    align-items: stretch;
+    padding-top: 0;
+  }
+  header#header .navbar-nav > li {
+    width: 100%;
+    margin: 0 !important;
+    padding: 0;
+    text-align: left;
+    border-bottom: solid 1px rgba(255, 255, 255, .16);
+  }
+  header#header .navbar-nav > li:last-child {
+    border-bottom: none;
+  }
+  header#header .navbar-nav > li > a {
+    display: block;
+    margin: 0;
+    padding: 12px 4px;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: .5px;
+    border-bottom: none;
+  }
+  header#header .navbar-nav > li > a:after {
+    display: none;
+  }
+  header#header .navbar-nav > .menu-item-has-children > a:after {
+    content: "";
+    display: block;
+    top: 20px;
+    right: 8px;
+    left: auto;
+    width: 10px;
+    height: 10px;
+    background: none;
+    border: solid #C6B981;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  header#header .navbar-nav > .menu-item-has-children:hover > a:after,
+  header#header .navbar-nav > .menu-item-has-children:focus-within > a:after {
+    top: 25px;
+    transform: rotate(225deg);
+  }
+  header#header .navbar-nav .menu-item-has-children > ul.sub-menu {
+    display: none;
+    position: static;
+    float: none;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    margin: 0 0 12px;
+    padding: 4px 0;
+    overflow: visible;
+    background: #1f1f1f;
+    text-align: left;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: none;
+  }
+  header#header .navbar-nav .menu-item-has-children:hover > ul.sub-menu,
+  header#header .navbar-nav .menu-item-has-children:focus-within > ul.sub-menu {
+    display: block;
+  }
+  header#header .navbar-nav ul.sub-menu li {
+    text-align: left;
+  }
+  header#header .navbar-nav ul.sub-menu li:hover {
+    background: none;
+  }
+  header#header .navbar-nav ul.sub-menu a {
+    padding: 11px 16px;
+    color: #fff;
+    font-size: 19px;
+    line-height: 26px;
+    font-weight: 400;
+    white-space: normal;
+  }
+  header#header .navbar-nav ul.sub-menu a:hover {
+    color: #C6B981;
+  }
+}
