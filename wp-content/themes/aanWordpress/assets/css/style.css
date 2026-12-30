@@ -15582,3 +15582,98 @@ header#header.addbg:has(.navbar-collapse.collapsing) {
     padding-bottom: 16px;
   }
 }
+/* Tablet and phone: buttons in "About our company" stay on one line */
+@media (max-width: 1024.99px) {
+  .about-section .col-7 .row > .col-md-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .about-section .col-7 .row a {
+    display: flex;
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 12px;
+  }
+}
+/* Phone: "About our company" in one column, text first, then the plaque */
+@media (max-width: 767.98px) {
+  .about-section .row > .col-7,
+  .about-section .row > .col-5 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .about-section .col-7 > .col-md-10 {
+    padding: 0;
+  }
+  .about-section .col-7 .row a {
+    max-width: none;
+  }
+  .about-section .col-5 .img-fluid {
+    display: block;
+    width: 260px;
+    margin: 24px auto 0;
+  }
+  .sell-vehicle-section h3 {
+    margin-top: 28px;
+  }
+  .insta-img {
+    margin-bottom: 14px;
+  }
+}
+/* Tablet and phone: the cover ends at the visible bottom of the screen (header included),
+   so the browser toolbar no longer cuts off the "View more" arrow */
+@media (max-width: 820.99px) {
+  .slider .home-slider .item {
+    min-height: max(440px, calc(100vh - 113px));
+    min-height: max(440px, calc(100svh - 113px));
+  }
+  .banner-section .section-btn {
+    bottom: 40px;
+  }
+}
+@media (max-width: 450.99px) {
+  .slider .home-slider .item {
+    min-height: max(440px, calc(100vh - 72px));
+    min-height: max(440px, calc(100svh - 72px));
+  }
+}
+/* Tablet and phone: the headline also shows on the cover, between the cars and a shorter arrow */
+@media (max-width: 1024.99px) {
+  .slider .home-slider .item {
+    align-items: flex-end;
+    padding-top: 0;
+  }
+  .slider .home-slider .item .banner-content .row {
+    margin-bottom: 0 !important;
+  }
+  .slider .home-slider .item .banner-content h1 {
+    margin: 0;
+    padding-bottom: 134px;
+    font-size: 48px;
+    line-height: 1.2;
+  }
+  .slider .home-slider .item .banner-content h1 img {
+    width: 4.3em;
+  }
+  .banner-section .section-btn {
+    bottom: 28px;
+  }
+  .banner-section .section-btn a {
+    height: 90px;
+  }
+  .banner-section .section-btn a:before {
+    height: 60px;
+  }
+  .banner-section .section-btn a:after {
+    top: 68px;
+  }
+  .banner-section .section-btn a:hover:after {
+    top: 56px;
+  }
+}
+@media (max-width: 600px) {
+  .slider .home-slider .item .banner-content h1 {
+    font-size: 6.7vw;
+    white-space: nowrap;
+  }
+}
