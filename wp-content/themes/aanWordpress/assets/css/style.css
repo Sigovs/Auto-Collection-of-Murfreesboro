@@ -15573,3 +15573,12 @@ header#header.addbg:has(.navbar-collapse.show),
 header#header.addbg:has(.navbar-collapse.collapsing) {
   background: #000;
 }
+/* Same air under "View all inventory" as above the section title */
+.home-inventory {
+  padding-bottom: 48px;
+}
+@media (max-width: 820.99px) {
+  .home-inventory {
+    padding-bottom: 16px;
+  }
+}
