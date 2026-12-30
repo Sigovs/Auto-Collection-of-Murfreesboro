@@ -13582,7 +13582,7 @@ header .head-collection a {
 }
 
 .sell-vehicle-section {
-  background: url("../images/sell-your-car-mclaren.jpg") no-repeat top center/cover;
+  background: linear-gradient(to bottom, rgb(10, 13, 20) 0, rgba(10, 13, 20, 0.6) 110px, rgba(10, 13, 20, 0) 300px), url("../images/sell-your-car-mclaren.jpg") no-repeat top center/cover;
   padding: 50px 0;
 }
 .sell-vehicle-section .section-title {
@@ -15401,7 +15401,8 @@ footer .footer-copyright .aan-name {
     margin-top: 113px;
   }
 }
-/* Shade behind the menu and the headline, tied to the hero edges so it works with any photo */
+/* Double gradient at the top and bottom of the cover: a short dense layer at the edge
+   over a long soft one. Keeps the menu and headline readable on any photo. */
 .slider .home-slider .item picture:after {
   content: "";
   position: absolute;
@@ -15410,15 +15411,24 @@ footer .footer-copyright .aan-name {
   bottom: 0;
   left: 0;
   pointer-events: none;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.78) 0, rgba(0, 0, 0, 0.71) 90px, rgba(0, 0, 0, 0) 250px), linear-gradient(to top, rgba(0, 0, 0, 0.88) 0, rgba(0, 0, 0, 0.72) 230px, rgba(0, 0, 0, 0) 400px);
+  background: linear-gradient(to bottom, rgba(10, 13, 20, 0.8) 0, rgba(10, 13, 20, 0.62) 70px, rgba(10, 13, 20, 0.28) 150px, rgba(10, 13, 20, 0) 240px),
+    linear-gradient(to bottom, rgba(10, 13, 20, 0.55) 0, rgba(10, 13, 20, 0.4) 14%, rgba(10, 13, 20, 0.18) 32%, rgba(10, 13, 20, 0) 52%),
+    linear-gradient(to top, rgba(10, 13, 20, 0.95) 0, rgba(10, 13, 20, 0.7) 120px, rgba(10, 13, 20, 0.35) 250px, rgba(10, 13, 20, 0) 380px),
+    linear-gradient(to top, rgba(10, 13, 20, 0.8) 0, rgba(10, 13, 20, 0.62) 20%, rgba(10, 13, 20, 0.24) 38%, rgba(10, 13, 20, 0) 58%);
 }
 @media (max-width: 1024.99px) {
   .slider .home-slider .item picture:after {
-    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 0, rgba(0, 0, 0, 0) 130px), linear-gradient(to top, rgba(0, 0, 0, 0.88) 0, rgba(0, 0, 0, 0.72) 205px, rgba(0, 0, 0, 0) 300px);
+    background: linear-gradient(to bottom, rgba(10, 13, 20, 0.6) 0, rgba(10, 13, 20, 0.3) 70px, rgba(10, 13, 20, 0) 140px),
+    linear-gradient(to bottom, rgba(10, 13, 20, 0.4) 0, rgba(10, 13, 20, 0) 45%),
+    linear-gradient(to top, rgba(10, 13, 20, 0.95) 0, rgba(10, 13, 20, 0.7) 110px, rgba(10, 13, 20, 0.4) 200px, rgba(10, 13, 20, 0) 290px),
+    linear-gradient(to top, rgba(10, 13, 20, 0.7) 0, rgba(10, 13, 20, 0.45) 45%, rgba(10, 13, 20, 0) 75%);
   }
 }
 @media (max-width: 820.99px) {
   .slider .home-slider .item picture:after {
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0, rgba(0, 0, 0, 0.6) 130px, rgba(0, 0, 0, 0) 280px);
+    background: linear-gradient(to bottom, rgba(10, 13, 20, 0.75) 0, rgba(10, 13, 20, 0.35) 80px, rgba(10, 13, 20, 0) 190px),
+    linear-gradient(to bottom, rgba(10, 13, 20, 0.45) 0, rgba(10, 13, 20, 0.2) 20%, rgba(10, 13, 20, 0) 42%),
+    linear-gradient(to top, rgba(10, 13, 20, 0.95) 0, rgba(10, 13, 20, 0.6) 130px, rgba(10, 13, 20, 0) 270px),
+    linear-gradient(to top, rgba(10, 13, 20, 0.7) 0, rgba(10, 13, 20, 0.35) 22%, rgba(10, 13, 20, 0) 45%);
   }
 }
